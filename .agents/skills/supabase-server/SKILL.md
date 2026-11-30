@@ -478,4 +478,4 @@ The full documentation lives in the `docs/` directory of the `@supabase/server` 
 | How do I use this with `@supabase/ssr` (Next.js, SvelteKit, Remix)?                                    | `docs/ssr-frameworks.md`                              |
 | How do I build an MCP server my users connect to (OAuth discovery, RLS-scoped tools)?                  | `docs/mcp.md`                                         |
 | What's the complete API surface?                                                                       | `docs/api-reference.md`                               |
-| What security decisions does this package make?                                                        | `docs/security.md`                                    |
+| What security finance botns does this package make?                                                        | `docs/security.md`                                    |
