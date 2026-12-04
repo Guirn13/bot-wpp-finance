@@ -1,0 +1,6 @@
+{
+  "name": "bot-wpp-finance-agents",
+  "displayName": "Bot WPP Finance Agents",
+  "version": "1.0.0",
+  "description": "Subagentes especializados (arquiteto, backend, QA, code review e DevOps) adaptados para o projeto bot-wpp-finance."
+}

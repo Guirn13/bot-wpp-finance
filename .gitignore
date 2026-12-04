@@ -1,8 +1,10 @@
 # Node modules
 node_modules/
 **/.local-chromium/
-.wwebjs_auth/
 
+# WhatsApp Web session & cache
+**/.wwebjs_auth/
+**/.wwebjs_cache/
 
 # Logs
 logs/
@@ -17,6 +19,7 @@ Thumbs.db
 
 # Environment variables
 .env
+**/.env
 
 # Optional npm cache directory
 .npm/
@@ -24,9 +27,9 @@ Thumbs.db
 # Output directories
 dist/
 build/
-
-# Puppeteer local Chromium
-**/.local-chromium/
+**/dist/
+**/build/
+*.tsbuildinfo
 
 # VSCode settings
 .vscode/
@@ -36,4 +39,9 @@ coverage/
 
 # IDE files
 .idea/
-*.imlnode_modules/
+*.iml
+
+# Local agent tooling & legacy local DB
+.agents/
+skills-lock.json
+db.json

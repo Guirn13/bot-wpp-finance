@@ -1,17 +1,23 @@
 {
-  "name": "gastos",
+  "name": "bot-wpp-finance",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Monorepo do Bot Controle de Gastos WPP + Plataforma Web",
+  "workspaces": [
+    "apps/*"
+  ],
   "scripts": {
-    "start": "node --watch ."
+    "start": "npm -w @bot-wpp-finance/backend run start:bot",
+    "dev": "npm -w @bot-wpp-finance/backend run dev:bot",
+    "start:bot": "npm -w @bot-wpp-finance/backend run start:bot",
+    "dev:bot": "npm -w @bot-wpp-finance/backend run dev:bot",
+    "start:api": "npm -w @bot-wpp-finance/backend run start:api",
+    "dev:api": "npm -w @bot-wpp-finance/backend run dev:api",
+    "dev:web": "npm -w @bot-wpp-finance/web run dev",
+    "build:web": "npm -w @bot-wpp-finance/web run build",
+    "preview:web": "npm -w @bot-wpp-finance/web run preview",
+    "test": "npm -w @bot-wpp-finance/backend run test",
+    "migrate:db-json": "npm -w @bot-wpp-finance/backend run migrate:db-json"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "lowdb": "^1.0.0",
-    "qrcode-terminal": "^0.12.0",
-    "whatsapp-web.js": "^1.27.0"
-  }
+  "license": "ISC"
 }
